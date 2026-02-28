@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TODOアプリ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📝 TODOアプリ</h1>
+        </header>
+
+        <div class="todo-form-container">
+            <h2>新しいTODOを追加</h2>
+            <form id="todoForm">
+                <div class="form-group">
+                    <label for="title">タイトル *</label>
+                    <input type="text" id="title" name="title" required placeholder="やるべきことを入力">
+                </div>
+
+                <div class="form-group">
+                    <label for="description">説明</label>
+                    <textarea id="description" name="description" rows="3" placeholder="詳細を入力（任意）"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="priority">優先度</label>
+                    <select id="priority" name="priority">
+                        <option value="low">低</option>
+                        <option value="medium" selected>中</option>
+                        <option value="high">高</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn-add">追加</button>
+            </form>
+        </div>
+
+        <div class="todo-list-container">
+            <h2>TODOリスト</h2>
+            <div id="todoList" class="todo-list">
+                <!-- TODOアイテムがここに表示されます -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
